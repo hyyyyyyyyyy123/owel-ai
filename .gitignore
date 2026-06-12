@@ -1,0 +1,13 @@
+code/frontend/node_modules/
+code/frontend/.next/
+code/backend/postgres-data/
+code/backend/__pycache__/
+code/backend/app/__pycache__/
+*.pyc
+__pycache__/
+.env
+*.env.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

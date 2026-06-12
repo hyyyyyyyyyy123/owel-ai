@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #FDFCFA;
+  color: #1F1E1C;
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Highlighted text — DESIGN.md L1 attention layer */
+mark {
+  background: #FAF3E0;
+  color: #1F1E1C;
+  font-weight: 500;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+/* ScoreBadge red dot */
+.score-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #E24B4A;
+  display: inline-block;
+  margin-right: 4px;
+  vertical-align: middle;
+}
